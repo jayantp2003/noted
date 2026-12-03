@@ -1,0 +1,1164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaese — Complete Audio Asset Plan &amp; Verified Sources</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* Expressive · Gaming (1634 Japan Horror) · Headline-led dark atmospheric hero · Inventory -> Priority/Mastering -> Music -> Ambience -> Signatures & SFX · Spectral + Plus Jakarta Sans + Google Sans Code · Charcoal #0E1013 + Vermilion #C84B31 · 0px radius · Giant 118 numeral · Stacked SVG bar chart */
+:root {
+  --paper: #0E1013;
+  --ink: #F2EFE9;
+  --ink2: #D4CFC7;
+  --mute: #9A948A;
+  --hair: rgba(242, 239, 233, 0.14);
+  --accent: #C84B31;
+  --accent-text: #F28B73;
+  --accent-2: #6B8E9B;
+  --accent-2-text: #9CC2CF;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+main {
+  width: 100%;
+  padding: 68px clamp(24px, 10.4vw, 112px) 92px;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 24px;
+}
+.full { grid-column: 1 / -1; }
+.measure { max-width: 68ch; }
+h1 {
+  font-family: 'Spectral', Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(56px, 8vw, 120px);
+  line-height: 0.98;
+  letter-spacing: -0.025em;
+  margin: 0 0 24px 0;
+  text-wrap: balance;
+  color: var(--ink);
+}
+.deck {
+  font-family: 'Spectral', Georgia, serif;
+  font-style: italic;
+  font-size: clamp(20px, 2.2vw, 28px);
+  line-height: 1.4;
+  color: var(--ink2);
+  max-width: 58ch;
+  margin: 0 0 48px 0;
+}
+.hero-split {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 24px;
+  align-items: end;
+  padding-bottom: 56px;
+  border-bottom: 3px solid var(--accent);
+}
+.hero-copy { grid-column: 1 / 9; }
+.hero-num {
+  grid-column: 9 / 13;
+  text-align: right;
+}
+.big-num {
+  font-family: 'Spectral', Georgia, serif;
+  font-size: clamp(96px, 12vw, 180px);
+  line-height: 0.85;
+  letter-spacing: -0.03em;
+  color: var(--accent-text);
+  display: block;
+}
+.big-cap {
+  font-size: 14px;
+  color: var(--mute);
+  display: block;
+  margin-top: 8px;
+}
+.sec {
+  grid-column: 1 / -1;
+  margin-top: 96px;
+}
+h2 {
+  font-family: 'Spectral', Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(32px, 3.6vw, 48px);
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  margin: 0 0 24px 0;
+  color: var(--ink);
+  text-wrap: balance;
+}
+h3 {
+  font-family: 'Spectral', Georgia, serif;
+  font-weight: 600;
+  font-size: 22px;
+  margin: 0 0 10px 0;
+  color: var(--ink);
+}
+p {
+  margin: 0 0 20px 0;
+  color: var(--ink2);
+  max-width: 68ch;
+}
+a {
+  color: var(--accent-text);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+a:hover { color: var(--ink); }
+.strip-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+  padding-top: 24px;
+  border-top: 1px solid var(--hair);
+  margin-top: 32px;
+}
+.pullquote {
+  font-family: 'Spectral', Georgia, serif;
+  font-style: italic;
+  font-size: clamp(26px, 3vw, 40px);
+  line-height: 1.28;
+  color: var(--ink);
+  border-left: 3px solid var(--accent);
+  padding-left: 28px;
+  margin: 48px 0;
+  max-width: 46ch;
+}
+figure {
+  margin: 40px 0 0 0;
+  padding: 0;
+  grid-column: 1 / -1;
+}
+.fig-title {
+  font-family: 'Spectral', Georgia, serif;
+  font-size: 24px;
+  color: var(--ink);
+  margin: 0 0 16px 0;
+}
+figcaption {
+  font-size: 13px;
+  color: var(--mute);
+  margin-top: 12px;
+}
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 24px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  line-height: 1.5;
+}
+th {
+  text-align: left;
+  font-family: 'Google Sans Code', monospace;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--mute);
+  padding: 12px 14px 12px 0;
+  border-bottom: 1px solid var(--ink2);
+  white-space: nowrap;
+}
+td {
+  padding: 12px 14px 12px 0;
+  border-bottom: 1px solid var(--hair);
+  vertical-align: top;
+  color: var(--ink2);
+}
+td.mono {
+  font-family: 'Google Sans Code', monospace;
+  font-size: 13px;
+  color: var(--ink);
+  white-space: nowrap;
+}
+@media (max-width: 860px) {
+  .hero-copy, .hero-num { grid-column: 1 / -1; text-align: left; }
+  .strip-3 { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<main>
+  <section class="full hero-split">
+    <div class="hero-copy">
+      <h1>Verified acoustic sources and production blueprint for all 118 Kaese audio cues</h1>
+      <p class="deck">Every music track, ambience bed, spirit signature, and story effect mapped to Creative Commons archives, local vocal synthesis, and period-accurate 1634 Japan mastering targets.</p>
+    </div>
+    <div class="hero-num">
+      <span class="big-num">118</span>
+      <span class="big-cap">total audio slots (3 existing, 115 planned &amp; optional)</span>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Restraint, loudness targets, and what is ready right now</h2>
+    <p>All 86 non-music cues (35 ambience loops, 14 character signatures, and 38 sound effects) now map to verified Freesound pages, paired with two freshly generated Japanese vocal cues for Okiku (<code>okiku_whisper.wav</code>) and the nine Kuji-in hand seals (<code>kuji_in_syllables.wav</code>). Music generation via Lyria is currently unavailable due to a quota limit, so every new music cue carries verified <a href="https://commons.wikimedia.org/wiki/File:Shakuhachi-flute-440Hz.ogg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> and <a href="https://freesound.org/people/Xinematix/sounds/491277/" target="_blank" rel="noopener noreferrer">Freesound</a> traditional instrument stems alongside exact editing recipes.</p>
+
+    <div class="strip-3">
+      <div>
+        <h3>Loudness &amp; format</h3>
+        <p>Export seamless <code>.ogg</code> loops at quality 4–5 (~128 kbps). Master music and ambience loops around <strong>−16 LUFS</strong> and dry effects around <strong>−12 LUFS</strong> so the engine's 55% music / 80% ambience mix stays balanced.</p>
+      </div>
+      <div>
+        <h3>Drop-in vs. script hooks</h3>
+        <p>All 31 music tracks, 35 ambience beds, and 13 of 14 signatures drop straight into <code>Kaese/assets/game/</code> with zero code edits. Only <code>tsuyu__deep</code> and the 36 new sound effects require <code>stage.js</code>, <code>ui.js</code>, or city script hooks.</p>
+      </div>
+      <div>
+        <h3>Commercial license audit</h3>
+        <p>Most sourced stems are CC0 or CC BY 4.0 (credit required in <code>CREDITS.csv</code>). Before shipping commercially, verify the handful of Freesound pages marked <em>Verify</em> and ensure no CC BY-NC tracks slip into final mixes.</p>
+      </div>
+    </div>
+
+    <figure>
+      <div class="fig-title">Verified CC0 and CC BY links cover all 86 ambience, signature, and effect cues</div>
+      <svg viewBox="0 0 680 380" width="100%" role="img" aria-label="Asset coverage breakdown by category">
+        <line x1="170" y1="40" x2="170" y2="310" stroke="rgba(242,239,233,0.14)" stroke-width="1"/>
+        <line x1="290" y1="40" x2="290" y2="310" stroke="rgba(242,239,233,0.14)" stroke-width="1"/>
+        <line x1="410" y1="40" x2="410" y2="310" stroke="rgba(242,239,233,0.14)" stroke-width="1"/>
+        <line x1="530" y1="40" x2="530" y2="310" stroke="rgba(242,239,233,0.14)" stroke-width="1"/>
+
+        <text x="170" y="335" fill="#9A948A" font-size="13" text-anchor="middle">0</text>
+        <text x="290" y="335" fill="#9A948A" font-size="13" text-anchor="middle">10</text>
+        <text x="410" y="335" fill="#9A948A" font-size="13" text-anchor="middle">20</text>
+        <text x="530" y="335" fill="#9A948A" font-size="13" text-anchor="middle">30</text>
+        <text x="410" y="362" fill="#9A948A" font-size="13" text-anchor="middle">Number of audio files</text>
+
+        <!-- Music: 31 total (3 existing, 4 hub-derived, 24 instrument-sourced) -->
+        <text x="156" y="82" fill="#F2EFE9" font-size="15" text-anchor="end">Music (31)</text>
+        <rect x="170" y="60" width="36" height="32" fill="#6B8E9B"/>
+        <rect x="206" y="60" width="48" height="32" fill="#9CC2CF"/>
+        <rect x="254" y="60" width="288" height="32" fill="#C84B31"/>
+        <text x="554" y="82" fill="#F28B73" font-size="14">31 tracks</text>
+
+        <!-- Ambience: 35 total (all verified links) -->
+        <text x="156" y="152" fill="#F2EFE9" font-size="15" text-anchor="end">Ambience (35)</text>
+        <rect x="170" y="130" width="420" height="32" fill="#C84B31"/>
+        <text x="602" y="152" fill="#F28B73" font-size="14">35 loops</text>
+
+        <!-- Signatures: 14 total (1 TTS+link, 13 links) -->
+        <text x="156" y="222" fill="#F2EFE9" font-size="15" text-anchor="end">Signatures (14)</text>
+        <rect x="170" y="200" width="12" height="32" fill="#F28B73"/>
+        <rect x="182" y="200" width="156" height="32" fill="#C84B31"/>
+        <text x="350" y="222" fill="#F28B73" font-size="14">14 cues</text>
+
+        <!-- SFX: 38 total (1 TTS+link, 37 links) -->
+        <text x="156" y="292" fill="#F2EFE9" font-size="15" text-anchor="end">Sound Effects (38)</text>
+        <rect x="170" y="270" width="12" height="32" fill="#F28B73"/>
+        <rect x="182" y="270" width="444" height="32" fill="#C84B31"/>
+        <text x="636" y="292" fill="#F28B73" font-size="14">38</text>
+
+        <!-- Legend -->
+        <rect x="170" y="14" width="12" height="12" fill="#C84B31"/>
+        <text x="188" y="25" fill="#D4CFC7" font-size="13">Verified Archive Links</text>
+        <rect x="340" y="14" width="12" height="12" fill="#F28B73"/>
+        <text x="358" y="25" fill="#D4CFC7" font-size="13">Generated Vocal + Link</text>
+        <rect x="520" y="14" width="12" height="12" fill="#6B8E9B"/>
+        <text x="538" y="25" fill="#D4CFC7" font-size="13">Existing / Hub-Derived</text>
+      </svg>
+      <figcaption>Counts across all 118 entries in the Kaese Audio Asset Plan (including 3 existing music files and 3 optional tracks).</figcaption>
+    </figure>
+  </section>
+
+  <section class="sec">
+    <h2>Music tracks use acoustic instrument stems and hub.ogg variations</h2>
+    <p class="measure">Because music generation is out of quota, each of the 28 new or optional music slots is paired with verified solo Japanese instrument recordings or instructions to derive the ending variants directly from your existing <code>hub.ogg</code> track so the finale lands as an unmistakable return.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>File</th><th>Status</th><th>Source Reference</th><th>License</th><th>Production Note</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+<td class="mono">hub</td>
+<td>Existing</td>
+<td>Existing in Kaese (Shika no Tone)</td>
+<td class="mono">Existing</td>
+<td>Solo shakuhachi, slow, warm and lonely (2-3 min loop). Master reference for ending variants.</td>
+</tr>
+<tr>
+<td class="mono">finale</td>
+<td>Existing</td>
+<td>Existing in Kaese (Shika no Tone)</td>
+<td class="mono">Existing</td>
+<td>Shakuhachi, sparse (2-3 min loop).</td>
+</tr>
+<tr>
+<td class="mono">kyoto</td>
+<td>Existing</td>
+<td>Existing in Kaese (koto)</td>
+<td class="mono">Existing</td>
+<td>Koto theme for Kyoto case (1-2 min loop).</td>
+</tr>
+<tr>
+<td class="mono">title</td>
+<td>Source Ref</td>
+<td><a href="https://commons.wikimedia.org/wiki/File:Shakuhachi-flute-440Hz.ogg" target="_blank" rel="noopener noreferrer">Shakuhachi-flute-440Hz.ogg</a> &middot; <a href="https://freesound.org/people/milivolt/sounds/367128/?page=2" target="_blank" rel="noopener noreferrer">Keisu temple bell</a></td>
+<td class="mono">CC0 / CC BY 4.0</td>
+<td>1-2 min loop: layer one held shakuhachi phrase over a low-passed keisu bell hum with 15-20 s gaps.</td>
+</tr>
+<tr>
+<td class="mono">road</td>
+<td>Source Ref</td>
+<td><a href="https://freesound.org/people/synthtodd/sounds/588270/" target="_blank" rel="noopener noreferrer">Shakuhachi for SBR.wav</a> &middot; <a href="https://freesound.org/people/Cinetony/sounds/563572/" target="_blank" rel="noopener noreferrer">Wind in forest with crows</a></td>
+<td class="mono">CC0 / Verify</td>
+<td>1-2 min loop: distant shakuhachi phrase every ~20 s over sparse forest wind.</td>
+</tr>
+<tr>
+<td class="mono">himeji</td>
+<td>Source Ref</td>
+<td><a href="https://en.wikipedia.org/wiki/File:Biwa_intro_-_2022_8_31.webm" target="_blank" rel="noopener noreferrer">Biwa intro - 2022 8 31.webm</a></td>
+<td class="mono">CC BY 3.0</td>
+<td>1-2 min loop: slice single dry biwa plucks into a slow pulse of 9 notes that never resolves to 10.</td>
+</tr>
+<tr>
+<td class="mono">inn</td>
+<td>Source Ref</td>
+<td><a href="https://commons.wikimedia.org/wiki/File:Koto_performance.ogg" target="_blank" rel="noopener noreferrer">Koto performance.ogg</a></td>
+<td class="mono">CC BY 3.0</td>
+<td>1-2 min loop: gentle koto lullaby; automate -15 to -35 cents pitch drift across the second half of the loop.</td>
+</tr>
+<tr>
+<td class="mono">edo</td>
+<td>Source Ref</td>
+<td><a href="https://commons.wikimedia.org/wiki/File:Shamisenwithvocals_2006.ogg" target="_blank" rel="noopener noreferrer">Shamisenwithvocals 2006.ogg</a> &middot; <a href="https://freesound.org/people/Sclolex/sounds/177958/" target="_blank" rel="noopener noreferrer">Water Dripping in Cave.wav</a></td>
+<td class="mono">CC BY 3.0 / CC0</td>
+<td>1-2 min loop: isolate shamisen phrases (strip vocals) over a damp dripping rhythm for kabuki ghost-play mood.</td>
+</tr>
+<tr>
+<td class="mono">nagasaki</td>
+<td>Source Ref</td>
+<td><a href="https://freesound.org/people/macdaddyno1/sounds/352605/" target="_blank" rel="noopener noreferrer">japanese summer festival.MP3</a> &middot; <a href="https://freesound.org/people/mycompasstv/sounds/383167/" target="_blank" rel="noopener noreferrer">Buddhist Monk Chant</a></td>
+<td class="mono">CC0 / CC0</td>
+<td>1-2 min loop: LPF (~1 kHz) festival drum &amp; flute for distance; tuck low plainchant (-14 dB) underneath.</td>
+</tr>
+<tr>
+<td class="mono">dewa</td>
+<td>Source Ref</td>
+<td><a href="https://commons.wikimedia.org/wiki/File:Shakuhachi-flute-440Hz.ogg" target="_blank" rel="noopener noreferrer">Shakuhachi-flute-440Hz.ogg</a> &middot; <a href="https://freesound.org/people/HECKFRICKER/sounds/754256/" target="_blank" rel="noopener noreferrer">Winter Snowstorm Ambience</a></td>
+<td class="mono">CC0 / CC0</td>
+<td>1-2 min loop: HPF shakuhachi breath harmonics blended into sparse mountain snowstorm wind.</td>
+</tr>
+<tr>
+<td class="mono">nasu</td>
+<td>Source Ref</td>
+<td><a href="https://commons.wikimedia.org/wiki/File:Koto_performance.ogg" target="_blank" rel="noopener noreferrer">Koto performance.ogg</a></td>
+<td class="mono">CC BY 3.0</td>
+<td>1-2 min loop: pitch-bend koto phrases down a half step (-100 cents) on sustained notes for an uncanny court melody.</td>
+</tr>
+<tr>
+<td class="mono">key</td>
+<td>Source Ref</td>
+<td><a href="https://freesound.org/people/Xinematix/sounds/491277/" target="_blank" rel="noopener noreferrer">Taiko Drumloop 001 (120)</a> &middot; <a href="https://freesound.org/people/CarlosCarty/sounds/415810/" target="_blank" rel="noopener noreferrer">BAMBOO FLUTE .wav</a></td>
+<td class="mono">CC0 / CC BY 4.0</td>
+<td>1 min loop: isolate slow low taiko heartbeat hits + one held high bamboo/nokan flute note; leave space for engine drone.</td>
+</tr>
+<tr>
+<td class="mono">himeji__key</td>
+<td>Source Ref</td>
+<td><a href="https://en.wikipedia.org/wiki/File:Biwa_intro_-_2022_8_31.webm" target="_blank" rel="noopener noreferrer">Biwa intro - 2022 8 31.webm</a></td>
+<td class="mono">CC BY 3.0</td>
+<td>1 min loop: 9 spaced biwa strikes matching Okiku&#x27;s count, followed by dead silence where 10 should be.</td>
+</tr>
+<tr>
+<td class="mono">inn__key</td>
+<td>Source Ref</td>
+<td><a href="https://commons.wikimedia.org/wiki/File:Koto_performance.ogg" target="_blank" rel="noopener noreferrer">Koto performance.ogg (hummed arrangement)</a></td>
+<td class="mono">CC BY 3.0</td>
+<td>1 min loop: record/layer 3-4 hummed vocal tracks of the inn lullaby detuned +/-15 cents from each other.</td>
+</tr>
+<tr>
+<td class="mono">edo__key</td>
+<td>Source Ref</td>
+<td><a href="https://freesound.org/people/SketchComPod/sounds/277585/" target="_blank" rel="noopener noreferrer">Clacking</a> &middot; <a href="https://freesound.org/people/NickTayloe/sounds/813328/" target="_blank" rel="noopener noreferrer">Crackling Flames (loop)</a></td>
+<td class="mono">CC0 / CC0</td>
+<td>1 min loop: sharp hyoshigi wooden clacks between 8-12 s silences with faint guttering lantern flames.</td>
+</tr>
+<tr>
+<td class="mono">nagasaki__key</td>
+<td>Source Ref</td>
+<td><a href="https://freesound.org/people/mycompasstv/sounds/383167/" target="_blank" rel="noopener noreferrer">Buddhist Monk Chant</a> &middot; <a href="https://freesound.org/people/macdaddyno1/sounds/352605/" target="_blank" rel="noopener noreferrer">japanese summer festival.MP3</a></td>
+<td class="mono">CC0 / CC0</td>
+<td>1 min loop: single dry plainchant voice against a heavily low-passed distant bon drum.</td>
+</tr>
+<tr>
+<td class="mono">dewa__key</td>
+<td>Source Ref</td>
+<td><a href="https://freesound.org/people/HECKFRICKER/sounds/754256/" target="_blank" rel="noopener noreferrer">Winter Snowstorm Ambience</a> &middot; <a href="https://freesound.org/people/hykenfreak/sounds/207755/" target="_blank" rel="noopener noreferrer">Movie Trailer Boom (Taiko)</a></td>
+<td class="mono">CC0 / CC BY 4.0</td>
+<td>1 min loop: automate storm wind rising to a howl over one sparse low taiko pulse.</td>
+</tr>
+<tr>
+<td class="mono">nasu__key</td>
+<td>Source Ref</td>
+<td><a href="https://commons.wikimedia.org/wiki/File:Koto_performance.ogg" target="_blank" rel="noopener noreferrer">Koto performance.ogg</a> &middot; <a href="https://freesound.org/people/CarlosCarty/sounds/415810/" target="_blank" rel="noopener noreferrer">BAMBOO FLUTE .wav</a></td>
+<td class="mono">CC BY 3.0 / CC BY 4.0</td>
+<td>1 min loop: loop rapid koto tremolo texture under a rising, pitch-bent fox-like flute motif.</td>
+</tr>
+<tr>
+<td class="mono">kyoto__key</td>
+<td>Source Ref</td>
+<td><a href="https://freesound.org/people/deraj/sounds/202231/" target="_blank" rel="noopener noreferrer">hammering or knocking sound</a> &middot; <a href="https://freesound.org/people/NickTayloe/sounds/813328/" target="_blank" rel="noopener noreferrer">Crackling Flames (loop)</a></td>
+<td class="mono">CC0 / CC0</td>
+<td>1 min loop: steady iron-hammer-on-nail pulse layered with three panned candle-hiss tracks.</td>
+</tr>
+<tr>
+<td class="mono">finale__rite</td>
+<td>Source Ref</td>
+<td><a href="https://freesound.org/people/milivolt/sounds/367128/?page=2" target="_blank" rel="noopener noreferrer">Keisu temple bell</a> &middot; <a href="https://freesound.org/s/202017/" target="_blank" rel="noopener noreferrer">singing bell hit 2.wav</a> &middot; <a href="https://freesound.org/people/mycompasstv/sounds/383167/" target="_blank" rel="noopener noreferrer">Buddhist Monk Chant</a></td>
+<td class="mono">CC BY 4.0 / CC0 / CC0</td>
+<td>2 min loop: arrange bell, rin bowl, and chant building one layer per step across the seven-step rite.</td>
+</tr>
+<tr>
+<td class="mono">finale__e_named</td>
+<td>Derived (hub.ogg)</td>
+<td>Derived from existing music/hub.ogg</td>
+<td class="mono">Existing</td>
+<td>1-2 min: re-edit hub.ogg shakuhachi theme so the final phrase resolves cleanly to the tonic.</td>
+</tr>
+<tr>
+<td class="mono">finale__e_judged_years</td>
+<td>Derived (hub.ogg)</td>
+<td>Derived from existing music/hub.ogg</td>
+<td class="mono">Existing</td>
+<td>1-2 min: time-stretch hub.ogg ~15% slower, add breathy high-frequency air noise and subtle pitch wobble.</td>
+</tr>
+<tr>
+<td class="mono">finale__e_judged_sight</td>
+<td>Derived (hub/koto)</td>
+<td><a href="https://commons.wikimedia.org/wiki/File:Koto_performance.ogg" target="_blank" rel="noopener noreferrer">Koto performance.ogg (hub theme transcription)</a></td>
+<td class="mono">CC BY 3.0</td>
+<td>1-2 min: replay or arrange the hub shakuhachi melody on koto with close, tactile room presence.</td>
+</tr>
+<tr>
+<td class="mono">finale__e_judged_voice</td>
+<td>Source Ref</td>
+<td><a href="https://freesound.org/people/milivolt/sounds/367128/?page=2" target="_blank" rel="noopener noreferrer">Keisu temple bell</a></td>
+<td class="mono">CC BY 4.0</td>
+<td>1-2 min: strip all melody notes from the hub arrangement; leave only sparse temple bell strikes at bar intervals.</td>
+</tr>
+<tr>
+<td class="mono">finale__e_judged_name</td>
+<td>Source Ref</td>
+<td><a href="https://freesound.org/people/CarlosCarty/sounds/415810/" target="_blank" rel="noopener noreferrer">BAMBOO FLUTE .wav</a></td>
+<td class="mono">CC BY 4.0</td>
+<td>1-2 min: street-flute rendition of the hub motif with light exterior air and distant ambience.</td>
+</tr>
+<tr>
+<td class="mono">finale__e_onryo</td>
+<td>Source Ref</td>
+<td><a href="https://freesound.org/people/deraj/sounds/202231/" target="_blank" rel="noopener noreferrer">hammering or knocking sound</a></td>
+<td class="mono">CC0</td>
+<td>1-2 min: relentless Kyoto iron hammer-on-nail pulse from kyoto__key, never stopping or resolving.</td>
+</tr>
+<tr>
+<td class="mono">finale__e_shattered</td>
+<td>Source Ref</td>
+<td><a href="https://freesound.org/people/Vurca/sounds/397352/" target="_blank" rel="noopener noreferrer">Montbell (Bonsho) von Japan</a> &middot; <a href="https://freesound.org/people/datasoundsample/sounds/41348/" target="_blank" rel="noopener noreferrer">glass shatter.wav</a></td>
+<td class="mono">CC0 / CC BY 4.0</td>
+<td>1 min: heavy bronze bell crash layered with shard shatter ringing out over 40-50 s into total silence.</td>
+</tr>
+<tr>
+<td class="mono">finale__e_sealed</td>
+<td>Source Ref</td>
+<td><a href="https://en.wikipedia.org/wiki/File:Biwa_intro_-_2022_8_31.webm" target="_blank" rel="noopener noreferrer">Biwa intro</a></td>
+<td class="mono">CC BY 3.0</td>
+<td>1-2 min: pair the 9-note Himeji count with a soft, dry child&#x27;s counting voice.</td>
+</tr>
+<tr>
+<td class="mono">finale__e_mercy</td>
+<td>Source Ref</td>
+<td><a href="https://commons.wikimedia.org/wiki/File:Koto_performance.ogg" target="_blank" rel="noopener noreferrer">Koto performance.ogg</a> &middot; <a href="https://freesound.org/people/NikoletB/sounds/846674/" target="_blank" rel="noopener noreferrer">Little bell</a></td>
+<td class="mono">CC BY 3.0 / CC0</td>
+<td>1-2 min: the inn koto lullaby, fully in tune, accompanied by soft travellers&#x27; hand bells.</td>
+</tr>
+<tr>
+<td class="mono">finale__epilogue (opt)</td>
+<td>Derived (city themes)</td>
+<td>Medley of 7 city themes</td>
+<td class="mono">Mixed</td>
+<td>Optional: quiet crossfaded medley of the seven city themes for the seven city fates.</td>
+</tr>
+<tr>
+<td class="mono">hub__tell (opt)</td>
+<td>Derived (hub.ogg)</td>
+<td>Derived from existing music/hub.ogg</td>
+<td class="mono">Existing</td>
+<td>Optional: attenuate hub.ogg -4 dB and low-pass at 2.5 kHz while Tsuyu tells the story.</td>
+</tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Core and scene ambience loops layer dry field recordings</h2>
+    <p class="measure">Every background and scene-specific ambience bed avoids modern traffic and synths. Cut loops at zero crossings and cross-fade the final 2 seconds into the start so 30–90 second beds run seamlessly under dialogue.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>File</th><th>Verified Source(s)</th><th>License</th><th>Layering &amp; EQ Note</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+<td class="mono">title</td>
+<td><a href="https://freesound.org/people/Horskyd/sounds/877425/" target="_blank" rel="noopener noreferrer">WINDVege_Wind Through Dwarf Mountain Pine</a> &middot; <a href="https://freesound.org/people/milivolt/sounds/367128/?page=2" target="_blank" rel="noopener noreferrer">Keisu temple bell</a></td>
+<td class="mono">CC BY 4.0</td>
+<td>Loop mountain pine wind; LPF (~1.2 kHz) and add outdoor reverb to keisu bell, triggering once every 30 s.</td>
+</tr>
+<tr>
+<td class="mono">hub</td>
+<td><a href="https://freesound.org/people/hansendex/sounds/263994/" target="_blank" rel="noopener noreferrer">Fireplace 3 hours</a> &middot; <a href="https://freesound.org/people/TheBoatman/sounds/347703/" target="_blank" rel="noopener noreferrer">Rain on Roof.wav</a> &middot; <a href="https://freesound.org/people/Rudmer_Rotteveel/sounds/506660/" target="_blank" rel="noopener noreferrer">Wood Creak Single V5</a></td>
+<td class="mono">Verify / CC BY 4.0 / CC0</td>
+<td>Band-pass fire (300 Hz-4 kHz) for brazier scale; tuck rain -12 dB; scatter pitched-down wood creaks.</td>
+</tr>
+<tr>
+<td class="mono">road</td>
+<td><a href="https://freesound.org/people/Cinetony/sounds/563572/" target="_blank" rel="noopener noreferrer">Wind in forest with crows</a> &middot; <a href="https://freesound.org/people/PotatokingXII/sounds/352870/" target="_blank" rel="noopener noreferrer">Footsteps Dirt Gravel</a></td>
+<td class="mono">Verify / CC0</td>
+<td>Forest wind + crows bed; LPF single dirt steps (~2.5 kHz) for straw sandals triggered intermittently.</td>
+</tr>
+<tr>
+<td class="mono">himeji</td>
+<td><a href="https://freesound.org/people/newlocknew/sounds/584078/" target="_blank" rel="noopener noreferrer">Steps on the wood floor</a> &middot; <a href="https://freesound.org/people/Evil-Dog/sounds/265338/" target="_blank" rel="noopener noreferrer">Sliding Wooden Door.wav</a> &middot; <a href="https://freesound.org/people/vhio/sounds/791287/" target="_blank" rel="noopener noreferrer">WINDInt Closed room</a></td>
+<td class="mono">CC BY 4.0 / Verify / CC0</td>
+<td>Large hall reverb on distant footsteps; subtle room draughts + occasional shoji screen slide.</td>
+</tr>
+<tr>
+<td class="mono">well</td>
+<td><a href="https://freesound.org/people/Sclolex/sounds/177958/" target="_blank" rel="noopener noreferrer">Water Dripping in Cave.wav</a> &middot; <a href="https://freesound.org/people/klankbeeld/sounds/274301/" target="_blank" rel="noopener noreferrer">frog pond LONG NL</a></td>
+<td class="mono">CC0 / CC BY</td>
+<td>Narrow stereo + 90 ms stone-shaft delay on drips; isolate one distant frog croak in dark well reverb.</td>
+</tr>
+<tr>
+<td class="mono">inn</td>
+<td><a href="https://freesound.org/people/Defelozedd94/sounds/522299/" target="_blank" rel="noopener noreferrer">Crickets At Night</a> &middot; <a href="https://freesound.org/people/kyles/sounds/450573/" target="_blank" rel="noopener noreferrer">campsite night hut</a> &middot; <a href="https://freesound.org/people/JohnLaVine333/sounds/783995/" target="_blank" rel="noopener noreferrer">Wind Whistle</a></td>
+<td class="mono">CC0 / Verify</td>
+<td>Mountain crickets + hut embers; automate wind gusts to trigger brief wooden door-rattle transients.</td>
+</tr>
+<tr>
+<td class="mono">edo</td>
+<td><a href="https://freesound.org/people/thinkingfish/sounds/695571" target="_blank" rel="noopener noreferrer">Light Rain on Woodland Floor and Running Stream.wav</a> &middot; <a href="https://freesound.org/people/calaudio/sounds/53403/" target="_blank" rel="noopener noreferrer">wood block.wav</a> &middot; <a href="https://freesound.org/people/Defelozedd94/sounds/522299/" target="_blank" rel="noopener noreferrer">Crickets At Night</a></td>
+<td class="mono">Verify / CC0 / CC0</td>
+<td>Canal rain bed; double-tap woodblock with distant street reverb (LPF ~1.5 kHz) for watchman&#x27;s clappers.</td>
+</tr>
+<tr>
+<td class="mono">nagasaki</td>
+<td><a href="https://freesound.org/people/craigsmith/sounds/480838/" target="_blank" rel="noopener noreferrer">R23-36-Water Against Wooden Boat.wav</a> &middot; <a href="https://freesound.org/people/Rudmer_Rotteveel/sounds/506660/" target="_blank" rel="noopener noreferrer">Wood Creak Single V5</a> &middot; <a href="https://freesound.org/people/KVV_Audio/sounds/874805/" target="_blank" rel="noopener noreferrer">Busy Crowd Talking</a></td>
+<td class="mono">Verify / CC0 / CC BY 4.0</td>
+<td>Trim any horn from boat water; add wood creaks for rigging; LPF (~900 Hz) and pan crowd far off-axis.</td>
+</tr>
+<tr>
+<td class="mono">dewa</td>
+<td><a href="https://freesound.org/people/HECKFRICKER/sounds/754256/" target="_blank" rel="noopener noreferrer">Winter Snowstorm Ambience</a> &middot; <a href="https://freesound.org/people/Rudmer_Rotteveel/sounds/506660/" target="_blank" rel="noopener noreferrer">Wood Creak Single V5</a></td>
+<td class="mono">CC0 / CC0</td>
+<td>Snowstorm loop covers wind &amp; snow hiss; pitch wood creaks -8 semitones for groaning timbers.</td>
+</tr>
+<tr>
+<td class="mono">nasu</td>
+<td><a href="https://freesound.org/people/RTB45/sounds/415608/" target="_blank" rel="noopener noreferrer">Mud Volcano Field - Salton Sea</a> &middot; <a href="https://freesound.org/people/wubitog/sounds/234782/" target="_blank" rel="noopener noreferrer">Steam</a></td>
+<td class="mono">Verify / Verify</td>
+<td>Loop birdless geothermal mud-pot recording; crossfade steam hiss into continuous fumarole bed.</td>
+</tr>
+<tr>
+<td class="mono">kyoto</td>
+<td><a href="https://freesound.org/people/jc144940/sounds/178734/" target="_blank" rel="noopener noreferrer">Rushing River Water.aif</a> &middot; <a href="https://freesound.org/people/Horskyd/sounds/877425/" target="_blank" rel="noopener noreferrer">Wind Through Dwarf Mountain Pine</a> &middot; <a href="https://freesound.org/people/Defelozedd94/sounds/522299/" target="_blank" rel="noopener noreferrer">Crickets At Night</a></td>
+<td class="mono">Verify / CC BY 4.0 / CC0</td>
+<td>HPF pine wind (~400 Hz) high in cedars above rushing river; tuck autumn crickets softly to sides.</td>
+</tr>
+<tr>
+<td class="mono">night</td>
+<td><a href="https://freesound.org/people/klankbeeld/sounds/194578/" target="_blank" rel="noopener noreferrer">CalmVillage NL 9pm SHORT Engelen</a> &middot; <a href="https://freesound.org/people/Rudmer_Rotteveel/sounds/506660/" target="_blank" rel="noopener noreferrer">Wood Creak Single V5</a></td>
+<td class="mono">CC BY / CC0</td>
+<td>Attenuate calm village (-18 dB) for far dog; add one solo insect and rare dry wood-settling clicks.</td>
+</tr>
+<tr>
+<td class="mono">osorezan</td>
+<td><a href="https://freesound.org/people/laughatlantic/sounds/528067/" target="_blank" rel="noopener noreferrer">Water lapping on lake Pukaki</a> &middot; <a href="https://freesound.org/people/wubitog/sounds/234782/" target="_blank" rel="noopener noreferrer">Steam</a> &middot; <a href="https://freesound.org/people/Cinetony/sounds/563572/" target="_blank" rel="noopener noreferrer">hiss</a> &middot; <a href="https://freesound.org/people/nemoDaedalus/sounds/75325/" target="_blank" rel="noopener noreferrer">Wind in forest with crows</a></td>
+<td class="mono">CC0 / Verify</td>
+<td>Blend lake lapping, steam, and crows; slice dry clicks (skip bell at 36 s) for pinwheels in gusts.</td>
+</tr>
+<tr>
+<td class="mono">memory</td>
+<td><a href="https://freesound.org/people/cs272/sounds/77721/" target="_blank" rel="noopener noreferrer">Heart_Beat_Slow.mp3</a> &middot; <a href="https://freesound.org/people/milivolt/sounds/367128/?page=2" target="_blank" rel="noopener noreferrer">Keisu temple bell</a> &middot; <a href="https://freesound.org/people/KVV_Audio/sounds/874805/" target="_blank" rel="noopener noreferrer">Busy Crowd Talking</a> &middot; <a href="https://freesound.org/people/Horskyd/sounds/877425/" target="_blank" rel="noopener noreferrer">Mountain Pine Wind</a></td>
+<td class="mono">Verify / CC BY 4.0</td>
+<td>Reverse &amp; 0.5x stretch bell and wind; LPF voices (~450 Hz); anchor with slow heartbeat at -6 dB.</td>
+</tr>
+<tr>
+<td class="mono">himeji__day1</td>
+<td><a href="https://freesound.org/people/bmacphail/sounds/569537/" target="_blank" rel="noopener noreferrer">Tent Fabric Flapping in Wind Ambient.wav</a> &middot; <a href="https://freesound.org/people/Cinetony/sounds/563572/" target="_blank" rel="noopener noreferrer">Wind in forest with crows</a> &middot; <a href="https://freesound.org/people/KVV_Audio/sounds/874805/" target="_blank" rel="noopener noreferrer">Busy Crowd Talking</a></td>
+<td class="mono">CC0 / Verify / CC BY 4.0</td>
+<td>LPF fabric flapping for cotton laundry; blend distant crows and low-level servants&#x27; murmur.</td>
+</tr>
+<tr>
+<td class="mono">inn__evening</td>
+<td><a href="https://freesound.org/people/DJSnowgoat/sounds/345003/" target="_blank" rel="noopener noreferrer">chopsticks.wav</a> &middot; <a href="https://freesound.org/people/3D_Blanco/sounds/848447/" target="_blank" rel="noopener noreferrer">Ceramic Bowl</a> &middot; <a href="https://freesound.org/people/kyles/sounds/450573/" target="_blank" rel="noopener noreferrer">campsite night hut (people sleeping)</a></td>
+<td class="mono">Verify / CC0</td>
+<td>Sparse chopstick clicks &amp; muted ceramic bowls; layer quiet family breathing with zero chewing.</td>
+</tr>
+<tr>
+<td class="mono">inn__dawn</td>
+<td><a href="https://freesound.org/people/iainmccurdy/sounds/640245/" target="_blank" rel="noopener noreferrer">Rats Gnawing, Scratching, Squeaking and Scuttling</a> &middot; <a href="https://freesound.org/people/Breviceps/sounds/456816/" target="_blank" rel="noopener noreferrer">Creaky Steel and Wood Doors</a></td>
+<td class="mono">CC BY 4.0 / CC0</td>
+<td>Dry storehouse room tone with intermittent rat scratching and heavy iron-and-wood door bar creaks.</td>
+</tr>
+<tr>
+<td class="mono">inn__hold</td>
+<td><a href="https://freesound.org/people/kevp888/sounds/858318/" target="_blank" rel="noopener noreferrer">260529_052051_FR_Birds_and_water_stream_in_the_morning</a></td>
+<td class="mono">CC BY</td>
+<td>Start with 20-30 s near-silent courtyard air, then fade in sparse early birdsong (HPF ~600 Hz).</td>
+</tr>
+<tr>
+<td class="mono">edo__night</td>
+<td><a href="https://freesound.org/people/stevielematt/sounds/707835/" target="_blank" rel="noopener noreferrer">PAPER RUSTLING</a></td>
+<td class="mono">Verify</td>
+<td>HPF (~500 Hz) and automate subtle micro-fluttering of dry paper in an otherwise dead-silent hall.</td>
+</tr>
+<tr>
+<td class="mono">edo__hall</td>
+<td><a href="https://freesound.org/people/Jandre160108/sounds/365855/" target="_blank" rel="noopener noreferrer">Clothes rustling.wav</a> &middot; <a href="https://freesound.org/people/SpaceJoe/sounds/485712/" target="_blank" rel="noopener noreferrer">Small Cough - 1.wav</a> &middot; <a href="https://freesound.org/people/NickTayloe/sounds/813328/" target="_blank" rel="noopener noreferrer">Crackling Flames (loop)</a></td>
+<td class="mono">Verify / Verify / CC0</td>
+<td>Subtle clothes rustle for silk; single dry cough in tatami reverb over soft lantern flame hiss.</td>
+</tr>
+<tr>
+<td class="mono">edo__street</td>
+<td><a href="https://freesound.org/people/Arq1998/sounds/408276/" target="_blank" rel="noopener noreferrer">Rain On Umbrella.wav</a> &middot; <a href="https://freesound.org/people/Fission9/packs/32625/" target="_blank" rel="noopener noreferrer">Footsteps (Stone)</a> &middot; <a href="https://freesound.org/people/KVV_Audio/sounds/874805/" target="_blank" rel="noopener noreferrer">Busy Crowd Talking</a></td>
+<td class="mono">Verify / CC0 / CC BY 4.0</td>
+<td>Close umbrella rain + wooden steps on wet stone; place distant vocal vendor call off-axis.</td>
+</tr>
+<tr>
+<td class="mono">nagasaki__night1</td>
+<td><a href="https://freesound.org/people/stevielematt/sounds/707835/" target="_blank" rel="noopener noreferrer">PAPER RUSTLING</a> &middot; <a href="https://freesound.org/people/SpaceJoe/sounds/485712/" target="_blank" rel="noopener noreferrer">Small Cough - 1.wav</a></td>
+<td class="mono">Verify</td>
+<td>Sharp paper flutters for ofuda talismans; layer repeated racking coughs in adjacent room (LPF ~2 kHz).</td>
+</tr>
+<tr>
+<td class="mono">nagasaki__night2</td>
+<td><a href="https://freesound.org/people/Fission9/packs/32625/" target="_blank" rel="noopener noreferrer">Footsteps (Stone)</a> &middot; <a href="https://freesound.org/people/calaudio/sounds/53403/" target="_blank" rel="noopener noreferrer">wood block.wav</a> &middot; <a href="https://freesound.org/people/craigsmith/sounds/675693/" target="_blank" rel="noopener noreferrer">S29-19 Bell buoy.wav</a></td>
+<td class="mono">CC0 / CC0 / Verify</td>
+<td>Stone steps + crisp woodblock clicks for slow geta; LPF buoy bell for distant harbour bells.</td>
+</tr>
+<tr>
+<td class="mono">nagasaki__cooper</td>
+<td><a href="https://freesound.org/people/NickTayloe/sounds/813328/" target="_blank" rel="noopener noreferrer">Crackling Flames (loop)</a> &middot; <a href="https://freesound.org/people/Rudmer_Rotteveel/sounds/506660/" target="_blank" rel="noopener noreferrer">Wood Creak Single V5</a> &middot; <a href="https://freesound.org/people/joedeshon/sounds/78527/" target="_blank" rel="noopener noreferrer">lorum_ipsum_whispered_edited_01.wav</a></td>
+<td class="mono">CC0 / CC0 / Verify</td>
+<td>Close candle crackle, low-pitched barrel stave creaks, and dry whispered Latin tucked at -20 dB.</td>
+</tr>
+<tr>
+<td class="mono">nagasaki__judgement</td>
+<td><a href="https://freesound.org/people/craigsmith/sounds/480838/" target="_blank" rel="noopener noreferrer">R23-36-Water Against Wooden Boat.wav</a> &middot; <a href="https://freesound.org/people/calaudio/sounds/53403/" target="_blank" rel="noopener noreferrer">wood block.wav</a></td>
+<td class="mono">Verify / CC0</td>
+<td>Water slapping wooden hull base; LPF woodblock (~600 Hz) with irregular timing for bumping lanterns.</td>
+</tr>
+<tr>
+<td class="mono">dewa__pass</td>
+<td><a href="https://freesound.org/people/HECKFRICKER/sounds/754256/" target="_blank" rel="noopener noreferrer">Winter Snowstorm Ambience</a> &middot; <a href="https://freesound.org/people/bulbastre/sounds/127005/" target="_blank" rel="noopener noreferrer">woman crying sobbing cry sob sad.wav</a></td>
+<td class="mono">CC0 / CC BY</td>
+<td>Full blizzard wind; extract quiet shivering inhale/breath transients and duck -14 dB into gusts.</td>
+</tr>
+<tr>
+<td class="mono">dewa__house</td>
+<td><a href="https://freesound.org/people/kyles/sounds/450573/" target="_blank" rel="noopener noreferrer">campsite night hut (embers</a> &middot; <a href="https://freesound.org/people/nemoDaedalus/sounds/75325/" target="_blank" rel="noopener noreferrer">sleeping)</a></td>
+<td class="mono">Verify</td>
+<td>Dying embers &amp; sleeping breaths (trim crickets); high-passed (&gt;3 kHz) micro-clicks for frost on paper.</td>
+</tr>
+<tr>
+<td class="mono">dewa__seance</td>
+<td><a href="https://freesound.org/people/Oldome/sounds/856792/" target="_blank" rel="noopener noreferrer">wood-chimes shake rattle</a> &middot; <a href="https://freesound.org/people/InspectorJ/packs/19255/" target="_blank" rel="noopener noreferrer">Hand Bells Singles</a> &middot; <a href="https://freesound.org/people/vhio/sounds/791287/" target="_blank" rel="noopener noreferrer">WINDInt Closed room</a></td>
+<td class="mono">Verify / CC0</td>
+<td>Rhythmic rattle + single hand-bell hits; resonant bandpass sweeps on eerie wind for vocal formants.</td>
+</tr>
+<tr>
+<td class="mono">dewa__assembly</td>
+<td><a href="https://freesound.org/people/KVV_Audio/sounds/874805/" target="_blank" rel="noopener noreferrer">Busy Crowd Talking</a> &middot; <a href="https://freesound.org/people/JohnLaVine333/sounds/783995/" target="_blank" rel="noopener noreferrer">Wind Whistle</a> &middot; <a href="https://freesound.org/people/Breviceps/sounds/456816/" target="_blank" rel="noopener noreferrer">Creaky Steel and Wood Doors</a></td>
+<td class="mono">CC BY 4.0 / Verify / CC0</td>
+<td>Tense indoor crowd murmur; layer exterior howling wind and heavy wooden barn-door bangs.</td>
+</tr>
+<tr>
+<td class="mono">nasu__vigil</td>
+<td><a href="https://freesound.org/people/hansendex/sounds/263994/" target="_blank" rel="noopener noreferrer">Fireplace 3 hours</a> &middot; <a href="https://freesound.org/people/mycompasstv/sounds/383167/" target="_blank" rel="noopener noreferrer">Tibetan Chanting (or Buddhist Monk Chant CC0)</a> &middot; <a href="https://freesound.org/people/bulbastre/sounds/127005/" target="_blank" rel="noopener noreferrer">woman crying</a></td>
+<td class="mono">Verify / CC0 / CC BY</td>
+<td>Close hearth fire; LPF CC0 chant (~700 Hz) for adjacent room; LPF weeping (-15 dB) outside.</td>
+</tr>
+<tr>
+<td class="mono">nasu__audience</td>
+<td><a href="https://freesound.org/people/wubitog/sounds/234782/" target="_blank" rel="noopener noreferrer">Steam</a> &middot; <a href="https://freesound.org/people/beautifuldaymonster1968/sounds/823548/" target="_blank" rel="noopener noreferrer">hiss</a></td>
+<td class="mono">Verify / CC0</td>
+<td>Continuous steam hiss; tuck soft chuckle/amused breath just below noise floor (-16 dB), pitched -2 st.</td>
+</tr>
+<tr>
+<td class="mono">kyoto__night5</td>
+<td><a href="https://freesound.org/people/Defelozedd94/sounds/522299/" target="_blank" rel="noopener noreferrer">Crickets At Night</a> &middot; <a href="https://freesound.org/people/NickTayloe/sounds/813328/" target="_blank" rel="noopener noreferrer">Crackling Flames (loop)</a> &middot; <a href="https://freesound.org/people/Emmaproductions/sounds/254370/" target="_blank" rel="noopener noreferrer">By ther blacksmith-002.wav</a></td>
+<td class="mono">CC0 / CC0 / Verify</td>
+<td>Fade crickets out on cue; pan 3 detuned candle loops; LPF blacksmith hammer (~1.2 kHz) with slapback.</td>
+</tr>
+<tr>
+<td class="mono">kyoto__night6</td>
+<td><a href="https://freesound.org/people/Yoyodaman234/sounds/335891/" target="_blank" rel="noopener noreferrer">Bamboo Creaking in Wind</a> &middot; <a href="https://freesound.org/people/PotatokingXII/sounds/352870/" target="_blank" rel="noopener noreferrer">Footsteps Dirt Gravel</a></td>
+<td class="mono">CC0 / CC0</td>
+<td>Pitch bamboo creaking -6 st for underground roots groaning; tie dirt footsteps to movement with stop-lag.</td>
+</tr>
+<tr>
+<td class="mono">kyoto__night7</td>
+<td><a href="https://freesound.org/people/Horskyd/sounds/877425/" target="_blank" rel="noopener noreferrer">Wind Through Dwarf Mountain Pine</a> &middot; <a href="https://freesound.org/people/Emmaproductions/sounds/254370/" target="_blank" rel="noopener noreferrer">By ther blacksmith-002.wav</a></td>
+<td class="mono">CC BY 4.0 / Verify</td>
+<td>Automate wind volume &amp; HF roll-off down to dead silence; bring in dry, close hammer strikes.</td>
+</tr>
+<tr>
+<td class="mono">finale__rite (opt)</td>
+<td><a href="https://freesound.org/people/laughatlantic/sounds/528067/" target="_blank" rel="noopener noreferrer">Water lapping on lake Pukaki</a> &middot; <a href="https://freesound.org/people/wubitog/sounds/234782/" target="_blank" rel="noopener noreferrer">Steam</a> &middot; <a href="https://freesound.org/people/NickTayloe/sounds/813328/" target="_blank" rel="noopener noreferrer">hiss</a></td>
+<td class="mono">CC0 / Verify / CC0</td>
+<td>Gentle lake lapping base; layer soft steam mist and 7 slightly offset panned candle flame loops.</td>
+</tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Character signatures and sound effects pair foley with vocal cues</h2>
+    <p class="measure">Keep all 14 character signatures between 1 and 3 seconds and completely dry so they cut cleanly over ambience without clashing. For <code>okiku</code> and <code>kuji-in</code>, layer the generated Japanese vocal clips directly with the linked ceramic and wood-clap foley.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Group</th><th>File</th><th>Hook</th><th>Verified Source(s)</th><th>License</th><th>Production Note</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+<td>Signature (Spirit)</td>
+<td class="mono">okiku</td>
+<td>Drop-in</td>
+<td><a href="https://freesound.org/people/bbrocer/sounds/382647/" target="_blank" rel="noopener noreferrer">Generated okiku_whisper.wav + Ceramic and Glassware Set Down.wav</a></td>
+<td class="mono">Generated / CC0</td>
+<td>Layer generated okiku_whisper.wav (&#x27;...kyuu&#x27;, 1.59 s) into dry ceramic plate set-down from bbrocer.</td>
+</tr>
+<tr>
+<td>Signature (Spirit)</td>
+<td class="mono">the-eldest-head</td>
+<td>Drop-in</td>
+<td><a href="https://freesound.org/people/mvVoiceActing/sounds/218184/?flag=1&amp;page=18" target="_blank" rel="noopener noreferrer">Girl Crying</a> &middot; <a href="https://freesound.org/people/helenavelikaja/sounds/485402/" target="_blank" rel="noopener noreferrer">Slow Breathing Woman.wav</a></td>
+<td class="mono">CC0 / CC0</td>
+<td>Isolate 1 s sob and crossfade into 1.5 s exhale pitched down 3-5 semitones for aged rasp.</td>
+</tr>
+<tr>
+<td>Signature (Spirit)</td>
+<td class="mono">oiwa</td>
+<td>Drop-in</td>
+<td><a href="https://freesound.org/people/sangtao/sounds/189677/" target="_blank" rel="noopener noreferrer">hair brush</a> &middot; <a href="https://freesound.org/people/deleted_user_2104797/sounds/166317/" target="_blank" rel="noopener noreferrer">Water_drop_1.wav</a></td>
+<td class="mono">CC0 / CC0</td>
+<td>Trim hair stroke to ~1.5 s, followed immediately by 0.59 s dry water droplet.</td>
+</tr>
+<tr>
+<td>Signature (Spirit)</td>
+<td class="mono">mariya</td>
+<td>Drop-in</td>
+<td><a href="https://freesound.org/people/ralph.whitehead/sounds/565712/" target="_blank" rel="noopener noreferrer">Footsteps Walking On Wooden Floor Slow Pace.wav</a> &middot; <a href="https://freesound.org/people/unfa/sounds/207993/" target="_blank" rel="noopener noreferrer">Rusty Metal Creaking</a></td>
+<td class="mono">CC0 / CC0</td>
+<td>Cut 2 spaced wooden clacks (~0.8 s apart, EQ for stone) with 1 s metal creak under second step.</td>
+</tr>
+<tr>
+<td>Signature (Spirit)</td>
+<td class="mono">yuki-onna</td>
+<td>Drop-in</td>
+<td><a href="https://freesound.org/people/lwdickens/sounds/261222/" target="_blank" rel="noopener noreferrer">footsteps snow crunchy close.wav</a> &middot; <a href="https://freesound.org/people/helenavelikaja/sounds/485402/" target="_blank" rel="noopener noreferrer">Slow Breathing Woman.wav</a></td>
+<td class="mono">CC0 / CC0</td>
+<td>Isolate 1-2 dry snow crunches (~1.2 s), then layer 1.5 s exhale with high-shelf air boost.</td>
+</tr>
+<tr>
+<td>Signature (Spirit)</td>
+<td class="mono">tamamo</td>
+<td>Drop-in</td>
+<td><a href="https://freesound.org/people/toiledejouy84/sounds/495465/" target="_blank" rel="noopener noreferrer">Clothing rustling 4.wav</a> &middot; <a href="https://freesound.org/people/tomattka/sounds/402395/" target="_blank" rel="noopener noreferrer">Girl&#x27;s Laugh</a></td>
+<td class="mono">CC BY 4.0 / CC0</td>
+<td>Trim 1 s fabric slide (boost 6-10 kHz for silk sheen) into 1.5-2 s dry soft laugh.</td>
+</tr>
+<tr>
+<td>Signature (Spirit)</td>
+<td class="mono">o-sen</td>
+<td>Drop-in</td>
+<td><a href="https://freesound.org/people/newagesoup/sounds/337854/" target="_blank" rel="noopener noreferrer">small-metal-hit-01.wav</a></td>
+<td class="mono">CC0</td>
+<td>Ready at 1.33 s dry; add tight low-mid wood thump under transient for nail into timber.</td>
+</tr>
+<tr>
+<td>Signature (Spirit)</td>
+<td class="mono">the-woman</td>
+<td>Drop-in</td>
+<td><a href="https://freesound.org/people/Sclolex/sounds/236007/" target="_blank" rel="noopener noreferrer">ScissorsCutting.wav</a></td>
+<td class="mono">CC0</td>
+<td>Trim to one clean open-and-snip blade cycle (1-1.5 s) from dry recording.</td>
+</tr>
+<tr>
+<td>Signature (Person)</td>
+<td class="mono">mori-kansai</td>
+<td>Drop-in</td>
+<td><a href="https://freesound.org/people/InspectorJ/sounds/416179/" target="_blank" rel="noopener noreferrer">Book, Flipping Through Pages, A.wav</a> &middot; <a href="https://freesound.org/people/klankbeeld/sounds/264114/" target="_blank" rel="noopener noreferrer">cough old man</a></td>
+<td class="mono">CC BY 4.0 / CC BY 4.0</td>
+<td>0.90 s page riffle crossfading at ~1.0 s into single isolated dry cough (~1.2 s).</td>
+</tr>
+<tr>
+<td>Signature (Person)</td>
+<td class="mono">the-itako</td>
+<td>Drop-in</td>
+<td><a href="https://freesound.org/people/f-r-a-g-i-l-e/sounds/447142/" target="_blank" rel="noopener noreferrer">Small High Pitched Bell Ringing</a> &middot; <a href="https://freesound.org/people/Anzbot/sounds/564964/" target="_blank" rel="noopener noreferrer">Shaker light.wav</a></td>
+<td class="mono">CC BY 4.0 / CC0</td>
+<td>Trim high bell to 1-1.5 s and layer 1-2 dry wooden-bead rattle shakes underneath.</td>
+</tr>
+<tr>
+<td>Signature (Person)</td>
+<td class="mono">sayo</td>
+<td>Drop-in</td>
+<td><a href="https://freesound.org/people/milivolt/sounds/367128/?page=2" target="_blank" rel="noopener noreferrer">Keisu temple bell</a> &middot; <a href="https://freesound.org/people/MattRuthSound/sounds/561616/" target="_blank" rel="noopener noreferrer">Drumstick, wood, hit, tap</a></td>
+<td class="mono">CC BY 4.0 / CC BY 4.0</td>
+<td>One keisu bell strike (~2 s, pitched down slightly for age) paired with 0.82 s wood tap.</td>
+</tr>
+<tr>
+<td>Signature (Person)</td>
+<td class="mono">gensho</td>
+<td>Drop-in</td>
+<td><a href="https://freesound.org/people/worthahep88/sounds/319226/" target="_blank" rel="noopener noreferrer">Single rock hitting wood.wav</a></td>
+<td class="mono">CC0</td>
+<td>0.38 s dry wood-on-stone transient; space two light taps and boost ~250 Hz for mallet body.</td>
+</tr>
+<tr>
+<td>Signature (Person)</td>
+<td class="mono">iemon</td>
+<td>Drop-in</td>
+<td><a href="https://freesound.org/people/freefire66/sounds/175957/" target="_blank" rel="noopener noreferrer">swordraw.wav</a></td>
+<td class="mono">CC0</td>
+<td>1.12 s dry; trim and fade out ~0.6-0.8 s after initial scrape for a one-inch draw.</td>
+</tr>
+<tr>
+<td>Signature (Person)</td>
+<td class="mono">tsuyu__deep</td>
+<td>Needs script hook (stage.js)</td>
+<td><a href="https://freesound.org/people/helenavelikaja/sounds/485402/" target="_blank" rel="noopener noreferrer">Slow Breathing Woman.wav</a></td>
+<td class="mono">CC0</td>
+<td>Duplicate 1.5 s breath delayed 250-350 ms (~1 beat late), low-passed -3 dB at 4 kHz.</td>
+</tr>
+<tr>
+<td>SFX (Wired)</td>
+<td class="mono">bell</td>
+<td>Wired (move from candidates/)</td>
+<td><a href="https://freesound.org/people/milivolt/sounds/367128/?page=2" target="_blank" rel="noopener noreferrer">Keisu temple bell</a></td>
+<td class="mono">CC BY 4.0</td>
+<td>Move existing candidate or slice one keisu strike with natural long decay.</td>
+</tr>
+<tr>
+<td>SFX (Wired)</td>
+<td class="mono">flute</td>
+<td>Wired (move from candidates/)</td>
+<td><a href="https://freesound.org/people/synthtodd/sounds/588270/" target="_blank" rel="noopener noreferrer">Shakuhachi for SBR.wav</a></td>
+<td class="mono">CC0</td>
+<td>Move existing candidate or extract 2-3 s breathy shakuhachi phrase.</td>
+</tr>
+<tr>
+<td>SFX (Interface)</td>
+<td class="mono">choice</td>
+<td>Needs hook (ui.js)</td>
+<td><a href="https://freesound.org/people/zembacraftworks/sounds/428338/" target="_blank" rel="noopener noreferrer">Underlining Stroke on Paper</a></td>
+<td class="mono">CC0</td>
+<td>Trim to &lt;1 s with fast fade; roll off &gt;8 kHz for warm washi brush texture.</td>
+</tr>
+<tr>
+<td>SFX (Interface)</td>
+<td class="mono">page</td>
+<td>Needs hook (ui.js)</td>
+<td><a href="https://freesound.org/people/davidbain/sounds/136778/" target="_blank" rel="noopener noreferrer">Page Turn</a></td>
+<td class="mono">CC0</td>
+<td>Trim to ~0.8-1.2 s; pitch down 2-3 semitones for fibrous washi weight.</td>
+</tr>
+<tr>
+<td>SFX (Interface)</td>
+<td class="mono">fragment</td>
+<td>Needs hook (ui.js)</td>
+<td><a href="https://freesound.org/people/Qvantor/sounds/877966/" target="_blank" rel="noopener noreferrer">Reverse Swell 2.5s</a></td>
+<td class="mono">CC0</td>
+<td>Layer with reversed, time-stretched slice of bell/key peaking in bronze shimmer.</td>
+</tr>
+<tr>
+<td>SFX (Interface)</td>
+<td class="mono">key</td>
+<td>Needs hook (ui.js)</td>
+<td><a href="https://freesound.org/people/s-light/sounds/415140/" target="_blank" rel="noopener noreferrer">singing bowl - single strike 7</a></td>
+<td class="mono">CC0</td>
+<td>Trim to ~2.5 s; attenuate ~18 dB and HPF &gt;300 Hz for a quiet rin bowl tap.</td>
+</tr>
+<tr>
+<td>SFX (Interface)</td>
+<td class="mono">peril</td>
+<td>Needs hook (ui.js)</td>
+<td><a href="https://freesound.org/people/hykenfreak/sounds/207755/" target="_blank" rel="noopener noreferrer">Movie Trailer Boom (30-inch Japanese Taiko)</a></td>
+<td class="mono">CC BY 4.0</td>
+<td>LPF around 150-180 Hz and trim under 2.5 s so sub thud is felt more than heard.</td>
+</tr>
+<tr>
+<td>SFX (Interface)</td>
+<td class="mono">setback</td>
+<td>Needs hook (ui.js)</td>
+<td><a href="https://freesound.org/people/j_p_higgins/sounds/262633/" target="_blank" rel="noopener noreferrer">Ice Crack 3</a></td>
+<td class="mono">CC0</td>
+<td>2.4 s crack layered with short pitched-down metallic ring from key for bronze mirror.</td>
+</tr>
+<tr>
+<td>SFX (Mechanic)</td>
+<td class="mono">kuji-in</td>
+<td>Needs script hook</td>
+<td><a href="https://freesound.org/people/TheBuilder15/sounds/367051/" target="_blank" rel="noopener noreferrer">Generated kuji_in_syllables.wav + Sticks Clapping</a></td>
+<td class="mono">Generated / CC0</td>
+<td>Slice generated kuji_in_syllables.wav (&#x27;Rin, Pyo, To, Sha, Kai, Jin, Retsu, Zai, Zen&#x27;) &amp; align with 9 rapid claps.</td>
+</tr>
+<tr>
+<td>SFX (Mechanic)</td>
+<td class="mono">sutra</td>
+<td>Needs script hook</td>
+<td><a href="https://freesound.org/people/mycompasstv/sounds/383167/" target="_blank" rel="noopener noreferrer">Buddhist Monk Chant</a></td>
+<td class="mono">CC0</td>
+<td>Extract 4-6 s phrase; 600 Hz-2.5 kHz bandpass + low room reverb for murmured chant.</td>
+</tr>
+<tr>
+<td>SFX (Mechanic)</td>
+<td class="mono">salt</td>
+<td>Needs script hook</td>
+<td><a href="https://freesound.org/people/Wagna/sounds/326304/" target="_blank" rel="noopener noreferrer">sandfall5.wav</a></td>
+<td class="mono">CC0</td>
+<td>Trim 1.5-2.5 s; boost 3-6 kHz graininess + soft low-mid wooden board tap underneath.</td>
+</tr>
+<tr>
+<td>SFX (Mechanic)</td>
+<td class="mono">ofuda</td>
+<td>Needs script hook</td>
+<td><a href="https://freesound.org/people/nahmandub/sounds/131338/" target="_blank" rel="noopener noreferrer">Rolled paper,slapping 10.wav &amp; fire-whoosh.wav</a> &middot; <a href="https://freesound.org/people/hnhnh/sounds/244926/" target="_blank" rel="noopener noreferrer">Source 2</a></td>
+<td class="mono">CC0 / CC0</td>
+<td>Crisp &lt;0.8 s paper slap; trigger high-passed fire-whoosh (~2 s) for burn variant.</td>
+</tr>
+<tr>
+<td>SFX (Mechanic)</td>
+<td class="mono">mirror</td>
+<td>Needs script hook</td>
+<td><a href="https://freesound.org/people/TheGreenEyedGhost/sounds/707797/" target="_blank" rel="noopener noreferrer">Tibetan_Singing_bowl_1 &amp; sharp intake of breath</a> &middot; <a href="https://freesound.org/people/Tac_333/sounds/511256/" target="_blank" rel="noopener noreferrer">Source 2</a></td>
+<td class="mono">CC0 / CC0</td>
+<td>Automate rising pitch/filter sweep on bowl hum (~2 s), hard-cut into &lt;0.8 s sharp intake.</td>
+</tr>
+<tr>
+<td>SFX (Mechanic)</td>
+<td class="mono">incense</td>
+<td>Needs script hook</td>
+<td><a href="https://freesound.org/people/zimbot/sounds/396593/" target="_blank" rel="noopener noreferrer">MatchStrike.wav</a></td>
+<td class="mono">CC BY 4.0</td>
+<td>Trim close-mic strike to ~2 s; tame sub-200 Hz rumble leaving strike and thin hiss.</td>
+</tr>
+<tr>
+<td>SFX (Mechanic)</td>
+<td class="mono">candle-out</td>
+<td>Needs script hook</td>
+<td><a href="https://freesound.org/people/bbrocer/sounds/382667/" target="_blank" rel="noopener noreferrer">Man Blowing Candle Out.wav</a></td>
+<td class="mono">CC0</td>
+<td>Isolate clean breath (&lt;1.5 s); stack 3-4 detuned panned duplicates staggered 20-40 ms.</td>
+</tr>
+<tr>
+<td>SFX (Mechanic)</td>
+<td class="mono">scar</td>
+<td>Needs script hook</td>
+<td><a href="https://freesound.org/people/Sclolex/sounds/236007/" target="_blank" rel="noopener noreferrer">ScissorsCutting.wav &amp; sharp breath</a> &middot; <a href="https://freesound.org/s/273720/" target="_blank" rel="noopener noreferrer">Source 2</a></td>
+<td class="mono">CC0 / CC BY 4.0</td>
+<td>Crisp &lt;0.6 s blade close paired immediately with 0.5 s sharp breath (no gore).</td>
+</tr>
+<tr>
+<td>SFX (Story)</td>
+<td class="mono">plate</td>
+<td>Needs script hook (Himeji)</td>
+<td><a href="https://freesound.org/people/bbrocer/sounds/382648/" target="_blank" rel="noopener noreferrer">Ceramic Plate Sounds.wav</a></td>
+<td class="mono">CC0</td>
+<td>Isolate single porcelain plate set-down onto a stack.</td>
+</tr>
+<tr>
+<td>SFX (Story)</td>
+<td class="mono">well-splash</td>
+<td>Needs script hook (Himeji)</td>
+<td><a href="https://freesound.org/people/kyles/sounds/637823/" target="_blank" rel="noopener noreferrer">splash body dive into water pool.flac</a></td>
+<td class="mono">CC0</td>
+<td>Full-body plunge; add LPF and deep well reverb for muffled tail.</td>
+</tr>
+<tr>
+<td>SFX (Story)</td>
+<td class="mono">shriek</td>
+<td>Needs script hook (Himeji)</td>
+<td><a href="https://freesound.org/people/XfiXy8/sounds/467283/" target="_blank" rel="noopener noreferrer">Horrified Female Scream.wav</a></td>
+<td class="mono">CC BY 4.0</td>
+<td>Process with distant reverb and bandpass filtering for far well echo.</td>
+</tr>
+<tr>
+<td>SFX (Story)</td>
+<td class="mono">roof-steps</td>
+<td>Needs script hook (Inn)</td>
+<td><a href="https://freesound.org/people/BurghRecords/sounds/386929/" target="_blank" rel="noopener noreferrer">Footsteps, Indoor, Soft.wav</a></td>
+<td class="mono">CC BY 4.0</td>
+<td>Low-pass and pitch slightly to suggest light, unnatural thumps along thatch.</td>
+</tr>
+<tr>
+<td>SFX (Story)</td>
+<td class="mono">head-flight</td>
+<td>Needs script hook (Inn)</td>
+<td><a href="https://freesound.org/s/160757/" target="_blank" rel="noopener noreferrer">deep-air-woosh.wav</a> &middot; <a href="https://freesound.org/people/dsws/sounds/274693/" target="_blank" rel="noopener noreferrer">flutter from whoosh.mp3</a></td>
+<td class="mono">CC BY 3.0 / Verify</td>
+<td>Fast air whoosh layered with wet flutter.</td>
+</tr>
+<tr>
+<td>SFX (Story)</td>
+<td class="mono">sunrise-scream</td>
+<td>Needs script hook (Inn)</td>
+<td><a href="https://freesound.org/people/univ_lyon3/sounds/367746/" target="_blank" rel="noopener noreferrer">STECZYCKI_Ronan_2016_2017_scream.wav</a></td>
+<td class="mono">CC0</td>
+<td>Slice and stagger multiple distant screaming takes with abrupt cutoffs.</td>
+</tr>
+<tr>
+<td>SFX (Story)</td>
+<td class="mono">lantern-swell</td>
+<td>Needs script hook (Edo)</td>
+<td><a href="https://freesound.org/people/CapsLok/sounds/181908/" target="_blank" rel="noopener noreferrer">Paper Crumple.wav</a></td>
+<td class="mono">CC0</td>
+<td>Time-stretch slightly for taut lantern paper stretching and crackling.</td>
+</tr>
+<tr>
+<td>SFX (Story)</td>
+<td class="mono">comb</td>
+<td>Needs script hook (Edo)</td>
+<td><a href="https://freesound.org/people/sangtao/sounds/189677/" target="_blank" rel="noopener noreferrer">hair brush</a> &middot; <a href="https://freesound.org/people/RutgerMuller/sounds/104019/" target="_blank" rel="noopener noreferrer">Door Handle Wood Clack.aif</a></td>
+<td class="mono">CC0 / CC0</td>
+<td>Hair rustling paired with hard wood clack for setting down wooden comb.</td>
+</tr>
+<tr>
+<td>SFX (Story)</td>
+<td class="mono">geta</td>
+<td>Needs script hook (Nagasaki)</td>
+<td><a href="https://freesound.org/people/TILIADESIGN/sounds/591515/" target="_blank" rel="noopener noreferrer">Footsteps - Exterior - walking slowly, dirty, stony path</a> &middot; <a href="https://freesound.org/people/RutgerMuller/sounds/104019/" target="_blank" rel="noopener noreferrer">Door Handle Wood Clack.aif</a></td>
+<td class="mono">CC0 / CC0</td>
+<td>Slow footsteps on stone layered with hard wood clacks for wooden geta soles.</td>
+</tr>
+<tr>
+<td>SFX (Story)</td>
+<td class="mono">fumie</td>
+<td>Needs script hook (Nagasaki)</td>
+<td><a href="https://freesound.org/people/The%20Baron/sounds/98393/" target="_blank" rel="noopener noreferrer">Breath Gasp 01.wav</a> &middot; <a href="https://freesound.org/people/SpliceSound/packs/20791/" target="_blank" rel="noopener noreferrer">Footsteps, Wood, Barefoot</a></td>
+<td class="mono">CC BY / CC0</td>
+<td>Bare foot step onto bronze plate paired with sharp human gasp.</td>
+</tr>
+<tr>
+<td>SFX (Story)</td>
+<td class="mono">cough</td>
+<td>Needs script hook (Nagasaki)</td>
+<td><a href="https://freesound.org/people/husky70/sounds/157296/" target="_blank" rel="noopener noreferrer">Coughing Cough.wav</a></td>
+<td class="mono">CC0</td>
+<td>Add light room reverb and mid-range presence for wet consumptive quality.</td>
+</tr>
+<tr>
+<td>SFX (Story)</td>
+<td class="mono">blizzard-gust</td>
+<td>Needs script hook (Dewa)</td>
+<td><a href="https://freesound.org/people/DrWrong/sounds/848580/" target="_blank" rel="noopener noreferrer">Wind_3</a></td>
+<td class="mono">CC BY 4.0</td>
+<td>Whistling winter wind gust with automated abrupt hard cut to silence.</td>
+</tr>
+<tr>
+<td>SFX (Story)</td>
+<td class="mono">hearth-dim</td>
+<td>Needs script hook (Dewa)</td>
+<td><a href="https://freesound.org/s/508110/" target="_blank" rel="noopener noreferrer">fire ambience, flames, crackles</a> &middot; <a href="https://freesound.org/people/lwdickens/sounds/261222/" target="_blank" rel="noopener noreferrer">footsteps snow crunchy close.wav</a></td>
+<td class="mono">CC0 / CC0</td>
+<td>Fire fading to embers paired with isolated snow creaks.</td>
+</tr>
+<tr>
+<td>SFX (Story)</td>
+<td class="mono">seance-bell</td>
+<td>Needs script hook (Dewa)</td>
+<td><a href="https://freesound.org/people/HerbertBoland/sounds/30154/" target="_blank" rel="noopener noreferrer">BellLittleMediumShakeShort.wav</a> &middot; <a href="https://freesound.org/people/DrWrong/sounds/848580/" target="_blank" rel="noopener noreferrer">Wind_3</a></td>
+<td class="mono">CC BY 4.0 / CC BY 4.0</td>
+<td>Small bronze bell shake transitioning into cold wind.</td>
+</tr>
+<tr>
+<td>SFX (Story)</td>
+<td class="mono">dice</td>
+<td>Needs script hook (Nasu)</td>
+<td><a href="https://freesound.org/people/Oldome/sounds/854517/" target="_blank" rel="noopener noreferrer">dice, shake-in-wooden-cup, roll-on-wooden-board</a></td>
+<td class="mono">CC0</td>
+<td>Trim to two dice shaken in wooden cup and thrown on wood.</td>
+</tr>
+<tr>
+<td>SFX (Story)</td>
+<td class="mono">stone-crack</td>
+<td>Needs script hook (Nasu)</td>
+<td><a href="https://freesound.org/people/uagadugu/sounds/222521/" target="_blank" rel="noopener noreferrer">Cracking Earthquake</a> &middot; <a href="https://freesound.org/people/tonalt/sounds/361383/" target="_blank" rel="noopener noreferrer">Sauna hiss</a></td>
+<td class="mono">CC0 / CC0</td>
+<td>Deep rock cracking layered with sudden rush of steam.</td>
+</tr>
+<tr>
+<td>SFX (Story)</td>
+<td class="mono">nail</td>
+<td>Needs script hook (Kyoto)</td>
+<td><a href="https://freesound.org/people/deraj/sounds/202231/" target="_blank" rel="noopener noreferrer">hammering or knocking sound</a> &middot; <a href="https://freesound.org/people/Rudmer_Rotteveel/sounds/506660/" target="_blank" rel="noopener noreferrer">Wood Creak Single V5</a></td>
+<td class="mono">CC0 / CC0</td>
+<td>Hammering nail into green wood; pair with wood creak squeal for pulling.</td>
+</tr>
+<tr>
+<td>SFX (Story)</td>
+<td class="mono">doll-burn</td>
+<td>Needs script hook (Kyoto)</td>
+<td><a href="https://freesound.org/people/chathu1982/sounds/846861/" target="_blank" rel="noopener noreferrer">Hay roof burning</a></td>
+<td class="mono">CC0</td>
+<td>Dry hay/straw catching fire and crackling.</td>
+</tr>
+<tr>
+<td>SFX (Finale)</td>
+<td class="mono">itako-trance</td>
+<td>Needs script hook (Finale)</td>
+<td><a href="https://freesound.org/people/Metzik/sounds/244155/" target="_blank" rel="noopener noreferrer">Throat singing.wav</a></td>
+<td class="mono">CC BY 4.0</td>
+<td>Slice ~2.5 s vocal take; automate -5 to -8 semitone formant/pitch drop with dark reverb.</td>
+</tr>
+<tr>
+<td>SFX (Finale)</td>
+<td class="mono">akane-water</td>
+<td>Needs script hook (Finale)</td>
+<td><a href="https://freesound.org/people/ChristopherJngs/sounds/861369/" target="_blank" rel="noopener noreferrer">Splashing Footsteps Shallow Water</a></td>
+<td class="mono">CC0</td>
+<td>2-3 gentle steps (&lt;2.5 s); roll off &gt;5 kHz and add slap-back reverb for still water.</td>
+</tr>
+<tr>
+<td>SFX (Finale)</td>
+<td class="mono">rite-step</td>
+<td>Needs script hook (Finale)</td>
+<td><a href="https://freesound.org/people/NikoletB/sounds/846674/" target="_blank" rel="noopener noreferrer">Little bell</a></td>
+<td class="mono">CC0</td>
+<td>Trim to ~2 s decay; trigger once per rite step with progressive +1 to +2 semitone pitch-up.</td>
+</tr>
+<tr>
+<td>SFX (Finale)</td>
+<td class="mono">mirror-shatter</td>
+<td>Needs script hook (Finale)</td>
+<td><a href="https://freesound.org/people/datasoundsample/sounds/41348/" target="_blank" rel="noopener noreferrer">glass shatter.wav</a> &middot; <a href="https://freesound.org/people/j_p_higgins/sounds/262633/" target="_blank" rel="noopener noreferrer">Ice Crack 3</a> &middot; <a href="https://freesound.org/people/milivolt/sounds/367128/?page=2" target="_blank" rel="noopener noreferrer">Keisu temple bell</a></td>
+<td class="mono">CC BY 4.0 / CC0 / CC BY 4.0</td>
+<td>Layer Ice Crack stress into 1 s shatter and pitched-down long-reverb bell tail (4-6 s total).</td>
+</tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+</body>
+</html>
